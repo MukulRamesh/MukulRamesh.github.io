@@ -170,15 +170,14 @@ entry("HERE Technologies", "Chicago, IL")
 role("AI Engineering Intern", "May 2026 " + EN + " Present")
 bullet(("Cut sign-localization error 32-fold", True),
        (", from 28.8 m to 0.9 m; 88% of signs now geolocate within 8 m at 39 seconds of CPU per sign.", False))
-bullet(("Rewrote the school-zone routing algorithm now running in production, recovering 55% of records the legacy pipeline was discarding.", False))
+bullet(("Rewrote the school-zone routing algorithm, now used by stakeholders to augment their workflows, recovering 55% of records the legacy pipeline was discarding.", False))
 bullet(("First place, HERE Chicago Geospatial Hackathon", True),
        ("; invited to the global final in Germany, top 2 worldwide among 279 entries.", False))
 
 entry("University of Chicago IT Services", "Chicago, IL")
 role("Student AI Developer", "October 2025 " + EN + " May 2026")
 bullet(("Wrote the prompt-engineering guide for the university's AI transition, so staff without prompting experience could use LLM tools.", False))
-bullet(("Helped build Curtis AI, an assistant that consolidated Google Drive and Box content into one searchable index.", False))
-bullet(("Integrated OpenAI and Gemini APIs into the GCP and AWS back end, so the assistant could use either provider.", False))
+bullet(("Helped build Curtis AI, an assistant that consolidated Google Drive and Box content, so staff got a coherent answer instead of reconciling contradictory documents by hand.", False))
 
 entry("Isles, Inc.", "Trenton, NJ")
 role("Software Development Intern", "June 2024 " + EN + " August 2024")
@@ -196,11 +195,11 @@ heading("Research")
 
 entry("Rutgers Center for Cognitive Science", "New Brunswick, NJ")
 role("IRT Research Fellow", "September 2024 " + EN + " August 2025")
-bullet(("Modeled task accuracy with hierarchical Bayes at 94% posterior coverage, setting priors from a meta-analysis of 8 papers.", False))
+bullet(("Tested whether active voice aids recall: 108 participants recalled passive and active headlines equally well.", False))
 
 entry("BLiNK Lab (Bilingualism: Language in Neurocognition)", "New Brunswick, NJ")
 role("Research Assistant", "May 2022 " + EN + " May 2023")
-bullet(("Rebuilt a 64-channel EEG pipeline in Python (MNE), recovering 33% more trials at half the preprocessing time.", False))
+bullet(("Eye-tracking study of early and late Spanish learners found late learners identified correct conjugations faster.", False))
 
 heading("Projects")
 
